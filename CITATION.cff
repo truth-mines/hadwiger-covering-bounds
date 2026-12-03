@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use this verification suite, please cite it using the metadata below."
+title: "Improved Asymptotic and Finite-Dimensional Upper Bounds for Hadwiger's Covering Problem (Verification Suite)"
+type: software
+authors:
+  - family-names: Tanaka
+    given-names: Toru
+    orcid: "https://orcid.org/0009-0000-1892-9641"
+repository-code: "https://github.com/truth-mines/hadwiger-covering-bounds"
+license: MIT
+keywords:
+  - Hadwiger covering conjecture
+  - illumination problem
+  - convex geometry
+  - economical convex coverings
+  - lattice covering
+  - exact rational arithmetic
+references:
+  - type: article
+    title: "Economical convex coverings and applications"
+    authors:
+      - family-names: Arya
+        given-names: Sunil
+      - family-names: da Fonseca
+        given-names: Guilherme D.
+      - family-names: Mount
+        given-names: David M.
+    year: 2024
+    doi: 10.1137/23M1568351
+  - type: article
+    title: "On Hadwiger's covering problem in small dimensions"
+    authors:
+      - family-names: Arman
+        given-names: Andrii
+      - family-names: Bondarenko
+        given-names: Andriy
+      - family-names: Prymak
+        given-names: Andriy
+    year: 2025
+    doi: 10.4153/S0008439525000384
+  - type: article
+    title: "Fractional illumination and the optimal exponential rate in Hadwiger's covering conjecture"
+    authors:
+      - family-names: Gorodzha
+        given-names: Yegor
+    year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2609.23913"

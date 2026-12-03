@@ -1,0 +1,64 @@
+{
+  "title": "Improved Asymptotic and Finite-Dimensional Upper Bounds for Hadwiger's Covering Problem (Exact-Arithmetic Verification Suite)",
+  "description": "Standalone exact-arithmetic verification and independent audit scripts accompanying 'Improved Asymptotic and Finite-Dimensional Upper Bounds for Hadwiger's Covering Problem'. The paper establishes two main results for the Hadwiger covering number H_d of arbitrary compact convex bodies in R^d: (1) the asymptotic upper bound H_d <= 2^(d-1) d (log d + log log d + O(1)) as d -> infinity, halving Gorodzha's leading constant (arXiv:2609.23913) via Arya, da Fonseca, and Mount's economical convex coverings (doi:10.1137/23M1568351), with uniform homothety ratio lambda_d = 1 - 1/(4 d log d) - 1/(8 d^2 (log d)^2); and (2) explicit finite-dimensional upper bounds H_5 <= 496, H_6 <= 1319, H_7 <= 3329, and H_8 <= 8073 at uniform homothety ratios lambda_d = 1 - 10^(-7)/(d + 3), improving Arman, Bondarenko, and Prymak (doi:10.4153/S0008439525000384) and the finite evaluations of Gorodzha's equation (8) (917, 2277, 5469, 12811). In dimension 5, dim5/verify.py certifies H_5 <= 496 using the A_5^* lattice (covering radius^2 = 35/72) in pure Python integer and rational arithmetic, corroborated by dim5/audit_independent.py (41 checks including 10 negative controls). In dimensions 6 through 8, higher_dim/verify.py certifies H_6 <= 1319, H_7 <= 3329, and H_8 <= 8073 from Schurmann-Vallentin lattice covering densities (doi:10.1007/s00454-005-1202-2) and Machin rational bounds on pi, corroborated by higher_dim/audit_finite.py (36 checks including 10 negative controls and a self-contained table-free A_d^* fallback giving 1322, 3338, 8126). For the asymptotic route, higher_dim/verify_adfm_hadwiger.py verifies the center-to-piece identity and positive-translate overlap bound in exact rational arithmetic on asymmetric polytopes (12,960 pentagon and 8,960 tetrahedron checks, 7 negative controls). None of the proofs is formalized in Lean or another proof assistant.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Tanaka, Toru",
+      "orcid": "0009-0000-1892-9641"
+    }
+  ],
+  "keywords": [
+    "Hadwiger covering conjecture",
+    "illumination problem",
+    "convex geometry",
+    "discrete geometry",
+    "economical convex coverings",
+    "lattice covering",
+    "John ellipsoid",
+    "exact rational arithmetic"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1137/23M1568351",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2303.08349",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2609.23913",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.4153/S0008439525000384",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2404.00547",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1112/jlms/s2-44.2.351",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s00454-005-1202-2",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.7153/mia-17-93",
+      "relation": "cites",
+      "scheme": "doi"
+    }
+  ]
+}

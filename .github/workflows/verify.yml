@@ -1,0 +1,49 @@
+name: Verify
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install NumPy for independent 5D geometric audit
+        run: |
+          set -euo pipefail
+          python3 -m pip install --upgrade pip
+          python3 -m pip install numpy
+
+      - name: Certify H_5 <= 496 (exact stdlib)
+        run: |
+          set -euo pipefail
+          python3 -I dim5/verify.py
+
+      - name: Certify H_6 <= 1319, H_7 <= 3329, H_8 <= 8073 (exact stdlib)
+        run: |
+          set -euo pipefail
+          python3 -I higher_dim/verify.py
+
+      - name: Run independent finite-dimensional exact audit (36 checks)
+        run: |
+          set -euo pipefail
+          python3 -I higher_dim/audit_finite.py
+
+      - name: Run exact-rational asymptotic route verification and negative controls
+        run: |
+          set -euo pipefail
+          python3 -I higher_dim/verify_adfm_hadwiger.py
+
+      - name: Run independent 5D geometric audit and negative controls (41 checks)
+        run: |
+          set -euo pipefail
+          python3 -B dim5/audit_independent.py
